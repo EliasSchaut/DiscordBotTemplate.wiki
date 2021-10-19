@@ -1,5 +1,3 @@
-# How to set up code
-
 ## Preparations
 * You need [node.js](https://nodejs.org/en/) installed.
 * You need a [Discord API Bot](https://discord.com/developers/applications) with it's token.
