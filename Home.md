@@ -8,3 +8,6 @@
 * [Add a slash-command](Add-a-slash-command)
 * [Add a language](Add-a-language)
 * [Add a database](Add-a-database)
+
+## How to use stuff from the template
+* [Use logger](Use-Logger)
