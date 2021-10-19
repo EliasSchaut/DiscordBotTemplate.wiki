@@ -29,6 +29,7 @@ module.exports = {
 | aliases | Aliases for the command | `['<String>', ..., '<String>']` | no |
 | args_needed | If true, the command will only execute, if at least one argument is given. If args_min_length is set, the command needs at least this number of argument | Boolean | only if args_min_length is set |
 | args_min_length | The minimal number arguments, the command needs to be executed | Number | no |
+| args_max_length | The maximal number arguments, the command needs to be executed | Number | no |
 | usage | The description, how the arguments must look like | String | only if args_needed is set |
 | guild_only | If true the command runs only in guilds | Boolean | no |
 | dm_only | If true the command runs only in dms | Boolean | no |
@@ -36,3 +37,4 @@ module.exports = {
 | admin_only | If true, only admins (see [config file](#config-file)) can run this command | Boolean | no |
 | nfsw | If true, the command runs only in nfsw channels | Boolean | no |
 | disabled | If true, the command is not usable | Boolean | no |
+| enable_slash | If true, the command is addressable via slash-command | Boolean | no |
