@@ -1,4 +1,3 @@
-# Config File
 | Key | Description | Value-Type | Need to set |
   --- |         --- |   --- |   ---
 | prefix | The bot's prefix | String | yes |
