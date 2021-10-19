@@ -16,3 +16,5 @@
 | default_lang | The default language in which the bot responds (discord response only) | String + value must be a key in lang_paths | yes |
 | enable_lang_change | If true the lang command is executable which allows users to change their personal language (language will only change for the specific user, not globally) | Boolean | yes |
 | lang_paths | Another json object which holds all supported languages. The keys in the json are the language names and the values the source relative to lang folder | String | yes |
+| auto_slash_options | If true, slash_commands receive automatically generated arguments, depending on max/min-args-needed | Boolean | yes |
+
