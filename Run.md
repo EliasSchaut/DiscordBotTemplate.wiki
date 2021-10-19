@@ -1,2 +1,3 @@
-Run `index.js` with `node index.js`. Alternative you can use `npm start`. \
-If you want to execute with [pm2](https://discordjs.guide/improving-dev-environment/pm2.html) run `npm run pm2`. You can restart the process with `npm run pm-restart` and kill it with `npm run pm-stop`.
+Run `index.js` with `node index.js` or `npm start`. \
+Alternative you can use `npm run pm`, `npm run pm-restart` and `npm run pm-stop`. 
+This will use [pm2](https://discordjs.guide/improving-dev-environment/pm2.html) for executing
