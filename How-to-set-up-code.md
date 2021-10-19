@@ -1,5 +1,5 @@
 ## Preparations
-* You need [node.js](https://nodejs.org/en/) installed.
+* You need [node.js](https://nodejs.org/en/) installed (version 16.6.0 or newer).
 * You need a [Discord API Bot](https://discord.com/developers/applications) with it's token.
 * You need a [Discord Server](https://support.discord.com/hc/en-us/articles/204849977-How-do-I-create-a-server) in which you can set permissions and invite the API Bot.
 
