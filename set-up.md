@@ -7,7 +7,7 @@
 
 ## Set Up
 1. Download the code
-2. Rename the [configuration file](./config/config-template.json) from ```config-template.json``` to ```config.json```
-3. Open the configuration file (now ```config.json```) and set values. The [Config-File-Table](#config-file) shows what can be set and how:
+2. Rename the [configuration file](https://github.com/EliasSchaut/Discord-Bot-Template/blob/main/config/config-template.json) from ```config-template.json``` to ```config.json```
+3. Open the configuration file (now ```config.json```) and set values. The [Config-File-Table](config-file) shows what can be set and how:
 4. Optional: Configure [`package.json`](https://discordjs.guide/improving-dev-environment/package-json-scripts.html) 
 5. Run `npm install`.
