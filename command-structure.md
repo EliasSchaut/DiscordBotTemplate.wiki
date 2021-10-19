@@ -1,5 +1,3 @@
-# Command
-
 ## Command Skeleton
 ```js
 module.exports = {
