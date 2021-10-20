@@ -1,3 +1,5 @@
+The following table provides explanations about the keys in the [config file](https://github.com/EliasSchaut/Discord-Bot-Template/blob/main/config/config-template.json)
+
 | Key | Description | Value-Type | Need to set |
   --- |         --- |   --- |   ---
 | prefix | The bot's prefix | String | yes |
