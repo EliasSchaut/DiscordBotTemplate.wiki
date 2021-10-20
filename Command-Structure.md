@@ -10,7 +10,7 @@ module.exports = {
     usage: '<usage>',
     guild_only: false
     dm_only: false,
-    need_permission: ['<permission1>'],
+    need_permission: ['<permission1>', '<permission2>'],
     admin_only: false,
     nsfw: false,
     disabled: false,
