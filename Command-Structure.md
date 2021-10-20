@@ -8,7 +8,7 @@ module.exports = {
     args_min_length: 0,
     args_max_length: 0,
     usage: '<usage>',
-    guild_only: false
+    guild_only: false,
     dm_only: false,
     need_permission: ['<permission1>', '<permission2>'],
     admin_only: false,
