@@ -6,16 +6,19 @@
 ```js
 module.exports = [
     {
-        "name": "command",
-        "description": "information for the specific command",
+        "name": "<option1>",
+        "description": "<description1>",
         "required": false,
         "choices": [
-            { "name": "help", "value": "help" },
-            { "name": "reload", "value": "reload" },
-            { "name": "lang", "value": "lang" },
-            { "name": "prefix", "value": "prefix" },
-            { "name": "echo", "value": "echo" },
-            { "name": "ping", "value": "ping" },
+            { "name": "<choice1>", "value": "<choice1>" },
+            { "name": "<choice2>", "value": "<choice2>" }
         ]
+    },
+    {
+        "name": "<option2>",
+        "description": "<description2>",
+        "required": false,
+        "choices": []
     }
+]
 ```
