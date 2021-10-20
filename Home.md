@@ -1,6 +1,6 @@
 WIP (!!!)
 
-## Information about setting up and running the code
+## How to set up and run code
 1. [Set Up](How-to-set-up-code)
 1. [Run](Run)
 
