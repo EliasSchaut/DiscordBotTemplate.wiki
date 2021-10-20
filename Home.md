@@ -1,5 +1,8 @@
 WIP (!!!)
 
+## How to use this wiki
+* \<something\> means you have to insert something here (without the \<\>)
+
 ## How to set up and run code
 1. [Set Up](How-to-set-up-code)
 1. [Run](Run)
