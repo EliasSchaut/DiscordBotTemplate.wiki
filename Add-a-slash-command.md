@@ -1,6 +1,11 @@
 ## How to make a command addressable via Slash Commands
+1. Add the [`enable_slash: true`](https://github.com/EliasSchaut/Discord-Bot-Template/wiki/Command-Structure#command-modificators) modificator to the command
+1. If the needs arguments you have, add slash options. There are two ways to do that.
+  * Create an [option model](#How-to-add-an-option-model)
+  * Autcreate options with the modificators [`min/max-args-needed](https://github.com/EliasSchaut/Discord-Bot-Template/wiki/Command-Structure#command-modificators), if `auto_slash_options` in [config file](https://github.com/EliasSchaut/Discord-Bot-Template/wiki/Config-File) is true.
+1. Restart/Start Programm
 
-
+## How to add an option model
 
 ## Option Model Sceleton
 ```js
