@@ -27,3 +27,12 @@ module.exports = [
     }
 ]
 ```
+
+| Key | Description | Value-Type |
+  --- |         --- |   ---
+| name | Displayed name of the option | String |
+| description | Displayed description the option | String |
+| required | The option must be set or is optional | Boolean |
+| choices | A list of choices for this option. If it's not empty, the user must use one of the given choices instead of something else | List |
+| choices.name | Displayed name of the choice | String |
+| choices.value | Value of the choice used in code later | String |
