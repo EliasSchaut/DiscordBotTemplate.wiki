@@ -11,7 +11,7 @@ WIP (!!!)
 ## How to add stuff to the template
 * [Add a command](Add-a-command)
 * [Add a slash-command](Add-a-slash-command)
-* [Add a language](Add-a-language)
+* [Add a language](How-to-language#add-a-language)
 * [Add a database](Add-a-database)
 
 ## How to use stuff from the template
