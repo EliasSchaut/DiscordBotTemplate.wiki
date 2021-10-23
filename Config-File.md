@@ -1,4 +1,4 @@
-The following table provides explanations about the keys in the [config file](https://github.com/EliasSchaut/Discord-Bot-Template/blob/main/config/config-template.json)
+The following table provides explanations about the keys in the [config file](https://github.com/EliasSchaut/Discord-Bot-Template/blob/main/config/config-template.json):
 
 | Key | Description | Value-Type | Must be set |
   --- |         --- |   --- |   ---
