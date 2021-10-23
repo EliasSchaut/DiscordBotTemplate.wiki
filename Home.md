@@ -13,7 +13,7 @@ WIP (!!!)
 * [Add a command](How-to-command#add-a-command)
 * [Add a slash-command](How-to-slash-command)
 * [Add a language](How-to-language#add-a-language)
-* [Add a database](How-to-database)
+* [Add a database](How-to-database#add-a-database)
 
 ## How to use stuff from the template
 * [Use logger](Use-Logger)
