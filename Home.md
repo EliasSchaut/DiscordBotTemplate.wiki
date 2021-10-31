@@ -19,4 +19,4 @@ WIP (!!!)
 * [Use logger](Use-Logger)
 
 ## How the template works
-* 
+* WIP
