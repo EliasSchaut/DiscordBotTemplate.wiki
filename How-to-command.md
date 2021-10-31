@@ -27,21 +27,3 @@ module.exports = {
     },
 };
 ```
-
-## Command Modifier
-| Key | Description | Value-Type | Required |
-  --- |         --- |   ---      |   ---
-| name | The name of the command | String + should be also the name of the file | yes |
-| description | The description of the command. It will be shown in help command | String | yes |
-| aliases | Aliases for the command | `['<String>', ..., '<String>']` | no |
-| args_needed | If true, the command will only execute, if at least one argument is given. If args_min_length is set, the command needs at least this number of argument | Boolean | only if args_min_length is set |
-| args_min_length | The minimal number arguments, the command needs to be executed | Number | no |
-| args_max_length | The maximal number arguments, the command needs to be executed | Number | no |
-| usage | The description, how the arguments must look like | String | only if args_needed is set |
-| guild_only | If true the command runs only in guilds | Boolean | no |
-| dm_only | If true the command runs only in dms | Boolean | no |
-| need_permission | Users who want to execute the command need to have these permissions. | `['<Discord-Permission>, ..., <Discord-Permission>']` (see [Discord-Permissions](https://discord.js.org/#/docs/main/stable/class/Permissions?scrollTo=s-FLAGS)) | no |
-| admin_only | If true, only admins (see [config file](#config-file)) can run this command | Boolean | no |
-| nsfw | If true, the command runs only in nfsw channels | Boolean | no |
-| disabled | If true, the command is not usable | Boolean | no |
-| enable_slash | If true, the command is addressable via slash-command | Boolean | no |
