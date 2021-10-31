@@ -28,7 +28,7 @@ module.exports = {
 };
 ```
 
-## Command Modificators
+## Command Modifier
 | Key | Description | Value-Type | Required |
   --- |         --- |   ---      |   ---
 | name | The name of the command | String + should be also the name of the file | yes |
