@@ -22,7 +22,7 @@ module.exports = {
     nsfw: false,
     disabled: false,
     enable_slash: false,
-    execute(msg, args) {  // msg = discord.js 'Message' object; args = given arguments as list
+    async execute(msg, args) {  // msg = discord.js 'Message' object; args = given arguments as list
         // your lovely code to execute
     },
 };
