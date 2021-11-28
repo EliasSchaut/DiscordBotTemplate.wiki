@@ -1,5 +1,3 @@
-WIP (!!!)
-
 ## How to use this wiki
 * This wiki assumes that you have experience with JavaSrcript, Node.js and some basic Discord.js
 * `<something>` means you have to insert something here (without the \<\>)
