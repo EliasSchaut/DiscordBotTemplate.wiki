@@ -17,6 +17,7 @@ WIP (!!!)
 * [Add a database](How-to-database#add-a-database)
 
 ## How to use stuff from the template
+* [Use a modification](How-to-modification#use-a-modicication)
 * [Use different languages](How-to-language#use-a-language)
 * [Use logger](How-to-logger)
 
