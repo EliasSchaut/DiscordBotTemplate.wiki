@@ -17,7 +17,7 @@ WIP (!!!)
 * [Add a database](How-to-database#add-a-database)
 
 ## How to use stuff from the template
-* [Use logger](Logger)
+* [Use logger](How-to-logger)
 
 ## How the template works
 * WIP
