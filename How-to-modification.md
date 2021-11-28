@@ -1,7 +1,11 @@
-## Add a modicications
+## Add a modicication
 1. Add a new JS file into [mods](https://github.com/EliasSchaut/Discord-Bot-Template/tree/main/js/cmd_modifications/mods) folder and name it like your modification
 1. Copy the [modification skeleton](#modification-skeleton) into the file
 1. Change the mod, like you want
+
+## Use a modicication
+1. Add the modification into a command as json element above the `execution` element (modifications below `execution` will be ignored) (example see in [command skeleton](How-to-command#command-skeleton))
+1. If the command is called, the `check` function all modifications will called. If one fails, the whole command will not executed and the `send_check_fail` function of the failed modification will be executed
 
 ## Modification skeleton
 ```js
