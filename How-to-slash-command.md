@@ -6,7 +6,7 @@
 1. Restart/Start Programm
 
 ## How to add an option model
-* Create a new JS file in [`option_models`](https://github.com/EliasSchaut/Discord-Bot-Template/src/handler/slash_handler/option_models) folder called `<name-of-command>.js`
+* Create a new JS file in [`option_models`](https://github.com/EliasSchaut/Discord-Bot-Template/tree/main/src/handler/slash_handler/option_models) folder called `<name-of-command>.js`
 * Copy the [option model sceleton](#option-model-sceleton) and past it into that file
 * Fill in the gaps
 
