@@ -1,5 +1,5 @@
 ## Add a modicication
-1. Add a new JS file into [mods](https://github.com/EliasSchaut/Discord-Bot-Template/tree/main/js/cmd_modifications/mods) folder and name it like your modification
+1. Add a new JS file into [mods](https://github.com/EliasSchaut/Discord-Bot-Template/tree/main/src/handler/modification_handler/mods) folder and name it like your modification
 1. Copy the [modification skeleton](#modification-skeleton) into the file
 1. Change the mod, like you want
 
