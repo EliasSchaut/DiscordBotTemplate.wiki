@@ -70,6 +70,8 @@ module.exports = { check, send_check_fail, is_valid, get, get_help, is_in, name,
 | args_needed | If true, the command will only execute, if at least one argument is given. If args_min_length is set, the command needs at least this number of argument | Boolean | only if args_min_length is set |
 | args_min_length | The minimal number arguments, the command needs to be executed | Number | no |
 | args_max_length | The maximal number arguments, the command needs to be executed | Number | no |
+| cooldown | Sets a cooldown for only this command. The number stands for seconds | Number | no |
+| cooldown_global | Sets a globally for all commands. The number stands for seconds | Number | no |
 | usage | The description, how the arguments must look like | String | only if args_needed is set |
 | guild_only | If true the command runs only in guilds | Boolean | no |
 | dm_only | If true the command runs only in dms | Boolean | no |
